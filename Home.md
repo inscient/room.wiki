@@ -20,6 +20,7 @@ Things to improve on the next go-around
   * Verb system
   * Better response to unknown commands
   * "You can't go that way" if you can't exit in a direction
+  * compound words
 * Add time
 * Actions
   * Add look
