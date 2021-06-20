@@ -3,7 +3,7 @@ Welcome to the room wiki!
 Things to improve on the next go-around
 
 * Worlds should load and save
-* * Things to save in the world state
+  * Things to save in the world state
 * * Time
 * * What has been visited
 * * Object state
